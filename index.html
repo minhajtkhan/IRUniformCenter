@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IR Uniform Center — School Uniforms, Medical Scrubs &amp; Corporate Wear</title>
+  <meta name="description" content="IR Uniform Center — Pakistan's trusted uniform store for school uniforms, medical scrubs, lab coats, winter blazers, sports kits, and corporate wear." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ======================================================================
+       1. Top Announcement Bar (#0e1a54 Navy — exact match)
+       ====================================================================== -->
+  <div class="announcement-bar" role="region" aria-label="Store announcements">
+    <div class="container announcement-bar__inner">
+      <span>FREE SHIPPING ON ALL ORDERS OVER 7,499 PKR.</span>
+      <span class="announcement-bar__dot" aria-hidden="true">•</span>
+      <span>MINIMUM ORDER 1,999/- PKR</span>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       2. Sticky 2-Row Centered-Logo Header (Minimog logo-center__2l)
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-top">
+      <!-- Left: Mobile Hamburger + Desktop Search Trigger -->
+      <div class="header-left">
+        <button class="mobile-menu-btn" id="openMobileMenuBtn" aria-label="Open menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+
+        <button class="header-search-trigger" id="openSearchBtn" aria-label="Search store">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+          <span>Search uniforms, scrubs, bags...</span>
+        </button>
+      </div>
+
+      <!-- Center: IR Uniform Center Brand Logo -->
+      <a href="#top" class="header-logo" aria-label="IR Uniform Center Home">
+        <svg class="header-logo__crest" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M24 3L42 10V23C42 33.8 34.2 41.9 24 45C13.8 41.9 6 33.8 6 23V10L24 3Z" fill="#0E1A54"/>
+          <path d="M24 7.5L38 13V23C38 31.4 31.8 37.9 24 40.5C16.2 37.9 10 31.4 10 23V13L24 7.5Z" stroke="#FBDE00" stroke-width="1.6"/>
+          <text x="24" y="29" text-anchor="middle" fill="#FFFFFF" font-family="Jost, sans-serif" font-size="16" font-weight="700" letter-spacing="1">IR</text>
+        </svg>
+        <div class="header-logo__text">
+          <span class="header-logo__brand">IR UNIFORM</span>
+          <span class="header-logo__sub">CENTER</span>
+        </div>
+      </a>
+
+      <!-- Right: Account, Wishlist, Cart -->
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchMobileBtn" aria-label="Search" title="Search">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8" />
+            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="accountBtn" aria-label="Account" title="Account">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        </button>
+
+        <button class="icon-btn" id="openWishlistBtn" aria-label="Wishlist" title="Wishlist">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+          <span class="icon-btn__badge is-empty" id="wishlistBadge">0</span>
+        </button>
+
+        <button class="icon-btn" id="openCartBtn" aria-label="Shopping Cart" title="Cart">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="icon-btn__badge is-empty" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Desktop Row 2: Main Navigation + Mega Menus -->
+    <nav class="header-nav" aria-label="Primary Navigation">
+      <div class="container">
+        <ul class="nav-list" id="desktopNavList"></ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ====================================================================
+         3. Hero Slideshow (Autoplay 3s, pagination dots, dual bottom buttons)
+         ==================================================================== -->
+    <section class="hero-slider" id="heroSlider" aria-label="Featured promotions">
+      <div class="hero-slides" id="heroSlides"></div>
+      <button class="hero-arrow hero-arrow--prev" id="heroPrev" aria-label="Previous slide">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6" />
+        </svg>
+      </button>
+      <button class="hero-arrow hero-arrow--next" id="heroNext" aria-label="Next slide">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6" />
+        </svg>
+      </button>
+      <div class="hero-controls" id="heroDots" role="tablist" aria-label="Slide pagination"></div>
+    </section>
+
+    <!-- ====================================================================
+         4. Intro Brand Story Rich Text Section (#f5f6f8)
+         ==================================================================== -->
+    <section class="rich-text-section">
+      <div class="container">
+        <h1 class="rich-text-section__title">Pakistan's Trusted Uniform Store</h1>
+        <p class="rich-text-section__body">
+          <strong>IR Uniform Center</strong> has been a trusted name in school, medical, and corporate outfitting across Pakistan.
+          From neatly tailored school uniforms and cozy winter blazers to wrinkle-free hospital scrubs and custom institutional wear,
+          we deliver dependable quality fabrics and precision sizing straight to your doorstep nationwide.
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. Best Sellers Collection (8 items — 4-col Minimog grid)
+         ==================================================================== -->
+    <section class="collection-section" data-collection-mount="best-sellers"></section>
+
+    <!-- ====================================================================
+         6. Promotion Countdown Timer Banner (#ee2b25 Red + #fbde00 Yellow)
+         ==================================================================== -->
+    <section class="countdown-section" aria-label="Flash sale countdown">
+      <div class="container countdown-inner">
+        <div>
+          <h2 class="countdown-heading">SALE IS LIVE</h2>
+          <p class="countdown-sub">Up to 25% OFF on Back-to-School Uniforms, Scrubs &amp; Bundles</p>
+        </div>
+
+        <div class="countdown-timer" aria-live="polite">
+          <div class="countdown-box">
+            <span class="countdown-digit" id="cdDays">02</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-box">
+            <span class="countdown-digit" id="cdHours">14</span>
+            <span class="countdown-label">Hrs</span>
+          </div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-box">
+            <span class="countdown-digit" id="cdMins">38</span>
+            <span class="countdown-label">Mins</span>
+          </div>
+          <span class="countdown-sep">:</span>
+          <div class="countdown-box">
+            <span class="countdown-digit" id="cdSecs">45</span>
+            <span class="countdown-label">Secs</span>
+          </div>
+        </div>
+
+        <button class="btn countdown-btn" data-open-collection="sale">Shop Collection</button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. School Uniforms Collection
+         ==================================================================== -->
+    <section class="collection-section" data-collection-mount="school-uniforms"></section>
+
+    <!-- ====================================================================
+         8. Quality Brands We Love + Scrolling Marquee + Navy Gradient Ticker
+         ==================================================================== -->
+    <section class="rich-text-section rich-text-section--compact">
+      <div class="container">
+        <h2 class="rich-text-section__title">Quality Brands &amp; Fabrics We Trust!</h2>
+      </div>
+    </section>
+
+    <div class="marquee-brands" aria-label="Featured uniform brands">
+      <div class="marquee-track" id="brandMarqueeTrack"></div>
+    </div>
+
+    <div class="marquee-trust" aria-label="Store highlights">
+      <div class="marquee-track" id="trustMarqueeTrack"></div>
+    </div>
+
+    <!-- ====================================================================
+         9. Medical Scrubs, Winter Wear, Sports & PE Kits Collections
+         ==================================================================== -->
+    <section class="collection-section" data-collection-mount="medical-scrubs"></section>
+    <section class="collection-section" data-collection-mount="winter-wear"></section>
+    <section class="collection-section" data-collection-mount="sports-kits"></section>
+
+    <!-- ====================================================================
+         10. Full-Width Mid-Page Promo Banner (image_with_text_2)
+         ==================================================================== -->
+    <section class="promo-banner" id="midPromoBanner">
+      <img class="promo-banner__img" id="midPromoImg" alt="Bulk School & Hospital Uniform Orders" />
+      <div class="promo-banner__overlay"></div>
+      <div class="promo-banner__content">
+        <h2 class="promo-banner__title">Institutional &amp; School Bulk Contracts</h2>
+        <p class="promo-banner__text">
+          Outfitting an entire school, hospital wing, or corporate staff? Get custom sizing runs, woven crests, and priority wholesale pricing at IR Uniform Center.
+        </p>
+        <button class="btn btn--secondary" data-open-collection="corporate-wear">Explore Corporate &amp; Bulk</button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         11. Corporate Wear, School Bags, Accessories Collections
+         ==================================================================== -->
+    <section class="collection-section" data-collection-mount="corporate-wear"></section>
+    <section class="collection-section" data-collection-mount="school-bags"></section>
+    <section class="collection-section" data-collection-mount="accessories"></section>
+
+    <!-- ====================================================================
+         12. Second Full-Width Promo Hero (mirrors "The Perfect Gift" banner)
+         ==================================================================== -->
+    <section class="promo-banner" id="giftPromoBanner">
+      <img class="promo-banner__img" id="giftPromoImg" alt="Complete School Starter Bundles" />
+      <div class="promo-banner__overlay"></div>
+      <div class="promo-banner__content">
+        <h2 class="promo-banner__title">Complete Uniform Bundles Ready to Wear</h2>
+        <p class="promo-banner__text">
+          Find full-term school uniform sets, embroidered blazers, and ergonomic bags — all in one place at IR Uniform Center.
+        </p>
+        <button class="btn btn--primary" data-open-collection="best-sellers">SHOP BUNDLES</button>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         13. Our Shop Showcase Strip
+         ==================================================================== -->
+    <section class="shop-showcase">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <h2 class="section-title">OUR SHOP</h2>
+        </div>
+        <div class="shop-showcase__grid" id="shopShowcaseGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         14. Customers Love Testimonials Carousel (#f5f5f5)
+         ==================================================================== -->
+    <section class="testimonials-section">
+      <div class="container">
+        <div class="testimonials-top">
+          <h2 class="section-title">Customers Love</h2>
+          <div class="testimonials-nav">
+            <button class="circle-nav-btn" id="testPrev" aria-label="Previous review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="15 18 9 12 15 6" />
+              </svg>
+            </button>
+            <span class="testimonials-fraction" id="testFraction">1 / 5</span>
+            <button class="circle-nav-btn" id="testNext" aria-label="Next review">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="9 18 15 12 9 6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonials-viewport">
+          <div class="testimonials-track" id="testimonialsTrack"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         15. Follow Us Instagram Gallery (@iruniformcenter)
+         ==================================================================== -->
+    <section class="instagram-section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <h2 class="section-title">Follow Us Instagram</h2>
+          <p class="instagram-sub">
+            Tag <strong>@iruniformcenter</strong> in your uniform photos for a chance to be featured here.
+          </p>
+        </div>
+        <div class="instagram-grid" id="instagramGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         16. Bottom Brands List Grid
+         ==================================================================== -->
+    <section class="brands-grid-section" aria-label="Partner uniform brands">
+      <div class="container">
+        <div class="brands-grid" id="bottomBrandsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       17. 4-Column Footer (#f5f5f5 — Exact Fareed Book Centre structure)
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <!-- Column 1: Contact On WhatsApp & Head Office -->
+      <div>
+        <h3 class="footer-col__title">Contact On WhatsApp</h3>
+        <a href="javascript:void(0)" class="footer-whatsapp-link" id="footerWhatsappLink">
+          <span>☏ 0300-1401299</span>
+        </a>
+        <p class="footer-address">
+          <strong>Head Office</strong><br />
+          Main Boulevard, Commercial Plaza,<br />
+          IR Uniform Center, Pakistan<br />
+          Mon – Sat: 10:00 AM – 9:00 PM
+        </p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="javascript:void(0)" class="footer-social-btn" aria-label="Facebook" data-toast="Opening IR Uniform Center Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="javascript:void(0)" class="footer-social-btn" aria-label="Instagram" data-toast="Opening @iruniformcenter on Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="javascript:void(0)" class="footer-social-btn" aria-label="WhatsApp" data-toast="WhatsApp support: 0300-1401299">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div>
+        <h3 class="footer-col__title">Quick links</h3>
+        <ul class="footer-links">
+          <li><a href="#top" data-toast="About IR Uniform Center">About Us</a></li>
+          <li><a href="javascript:void(0)" data-toast="Contact us at info@iruniformcenter.com">Contact Us</a></li>
+          <li><a href="javascript:void(0)" data-toast="Showroom branches across major cities">Our Branches</a></li>
+          <li><a href="javascript:void(0)" data-open-collection="corporate-wear">Bulk &amp; School Orders</a></li>
+          <li><a href="javascript:void(0)" data-toast="Standard School &amp; Adult Size Chart (20–44 / XS–XXL)">Size Guide</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Customer Support -->
+      <div>
+        <h3 class="footer-col__title">Customer Support</h3>
+        <ul class="footer-links">
+          <li><a href="javascript:void(0)" data-toast="FAQs — Sizing, Care &amp; Exchanges">FAQs</a></li>
+          <li><a href="javascript:void(0)" data-toast="Privacy Policy — IR Uniform Center">Privacy Policy</a></li>
+          <li><a href="javascript:void(0)" data-toast="7-Day Easy Size Exchange &amp; Refund Policy">Refund Policy</a></li>
+          <li><a href="javascript:void(0)" data-toast="Terms &amp; Conditions">Terms and Conditions</a></li>
+          <li><a href="javascript:void(0)" data-toast="Nationwide delivery within 2–4 working days">Shipping and Delivery</a></li>
+          <li><a href="javascript:void(0)" data-toast="Cancel within 12 hours of placing order">Order Cancellation Policy</a></li>
+          <li><a href="javascript:void(0)" data-toast="Enter your tracking ID on WhatsApp: 0300-1401299">Order Tracking</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 4: Newsletter -->
+      <div>
+        <h3 class="footer-col__title">Let's get in touch</h3>
+        <p class="footer-newsletter__text">
+          Sign up for our newsletter and receive 10% off your first uniform order with code <strong>WELCOME10</strong>.
+        </p>
+        <form class="footer-newsletter__form" id="newsletterForm">
+          <input type="email" class="footer-newsletter__input" id="newsletterEmail" placeholder="Enter your email" required aria-label="Email address" />
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+        <p class="footer-newsletter__msg" id="newsletterMsg"></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom__inner">
+        <p>&copy; 2026 IR Uniform Center. All rights reserved.</p>
+        <div class="payment-badges" aria-label="Accepted payment methods">
+          <span class="payment-badge">Cash on Delivery</span>
+          <span class="payment-badge">VISA</span>
+          <span class="payment-badge">Mastercard</span>
+          <span class="payment-badge">JazzCash</span>
+          <span class="payment-badge">EasyPaisa</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Mobile Sticky Bottom Bar
+       ====================================================================== -->
+  <nav class="mobile-sticky-bar" aria-label="Mobile quick actions">
+    <a href="#top" class="mobile-sticky-btn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <span>Home</span>
+    </a>
+    <button class="mobile-sticky-btn" data-open-collection="all">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <span>Shop</span>
+    </button>
+    <button class="mobile-sticky-btn" id="mobileWishlistBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      <span>Wishlist</span>
+    </button>
+    <button class="mobile-sticky-btn" id="mobileCartBtn">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/></svg>
+      <span>Cart (<span id="mobileCartCount">0</span>)</span>
+    </button>
+  </nav>
+
+  <!-- Floating 10% Off Offer Trigger & WhatsApp Support Button -->
+  <button class="floating-offer-tab" id="openWelcomeOfferBtn" aria-label="Get 10% off your first order">
+    <span>🎁 Get 10% Off</span>
+  </button>
+
+  <button class="floating-whatsapp" id="floatingWhatsappBtn" aria-label="Chat on WhatsApp" title="WhatsApp IR Uniform Center">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+  </button>
+
+  <!-- ======================================================================
+       Shared Backdrop
+       ====================================================================== -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- ======================================================================
+       Mobile Menu Drawer (Left)
+       ====================================================================== -->
+  <aside class="drawer drawer--left" id="mobileMenuDrawer" aria-label="Mobile menu">
+    <div class="drawer__header">
+      <h2 class="drawer__title">IR Uniform Center</h2>
+      <button class="close-btn" data-close-all aria-label="Close menu">&times;</button>
+    </div>
+    <div class="drawer__body">
+      <ul class="mobile-nav-list" id="mobileNavList"></ul>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       Shopping Cart Drawer (Right)
+       ====================================================================== -->
+  <aside class="drawer drawer--right" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer__header">
+      <h2 class="drawer__title">Shopping Cart (<span id="cartDrawerCount">0</span>)</h2>
+      <button class="close-btn" data-close-all aria-label="Close cart">&times;</button>
+    </div>
+    <div class="drawer__shipping-bar" id="shippingBar">
+      <span id="shippingText">Add <strong>Rs. 7,499</strong> more to unlock FREE SHIPPING!</span>
+      <div class="shipping-progress">
+        <div class="shipping-progress__fill" id="shippingProgressFill" style="width: 0%"></div>
+      </div>
+    </div>
+    <div class="drawer__body" id="cartDrawerBody"></div>
+    <div class="drawer__footer" id="cartDrawerFooter">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Discount code (try WELCOME10)" />
+        <button class="btn btn--outline" id="applyPromoBtn" style="padding: 8px 14px; font-size: 13.5px;">Apply</button>
+      </div>
+      <div class="cart-summary-row">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">Rs. 0</span>
+      </div>
+      <div class="cart-summary-row" id="cartDiscountRow" style="display: none; color: #1f7a44;">
+        <span>Discount (WELCOME10)</span>
+        <span id="cartDiscountVal">- Rs. 0</span>
+      </div>
+      <div class="cart-summary-row cart-summary-row--total">
+        <span>Total</span>
+        <span id="cartTotal">Rs. 0</span>
+      </div>
+      <button class="btn btn--navy" id="checkoutBtn" style="width: 100%;">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- ======================================================================
+       Wishlist Drawer (Right)
+       ====================================================================== -->
+  <aside class="drawer drawer--right" id="wishlistDrawer" aria-label="Wishlist">
+    <div class="drawer__header">
+      <h2 class="drawer__title">My Wishlist (<span id="wishlistDrawerCount">0</span>)</h2>
+      <button class="close-btn" data-close-all aria-label="Close wishlist">&times;</button>
+    </div>
+    <div class="drawer__body" id="wishlistDrawerBody"></div>
+  </aside>
+
+  <!-- ======================================================================
+       Top Predictive Search Overlay
+       ====================================================================== -->
+  <div class="search-overlay" id="searchOverlay" role="dialog" aria-label="Search IR Uniform Center">
+    <div class="container">
+      <div class="search-overlay__bar">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input type="search" class="search-overlay__input" id="searchInput" placeholder="Search school shirts, scrubs, blazers, bags..." autocomplete="off" />
+        <button class="close-btn" data-close-all aria-label="Close search">&times;</button>
+      </div>
+      <p id="searchMeta" style="font-size: 13.5px; color: #666; margin-bottom: 16px;">Popular products at IR Uniform Center</p>
+      <div class="search-results-grid" id="searchResultsGrid"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Product Quick View Modal
+       ====================================================================== -->
+  <div class="modal" id="quickViewModal" role="dialog" aria-modal="true" aria-label="Product Quick View">
+    <div class="modal__dialog">
+      <button class="close-btn modal__close" data-close-all aria-label="Close quick view">&times;</button>
+      <div id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Collection Browser & Sorting Modal (Mirrors Fareed Book Centre filters)
+       ====================================================================== -->
+  <div class="modal" id="collectionModal" role="dialog" aria-modal="true" aria-label="Browse Collection">
+    <div class="modal__dialog modal__dialog--wide">
+      <button class="close-btn modal__close" data-close-all aria-label="Close collection">&times;</button>
+      <div class="collection-modal__head">
+        <div>
+          <h2 class="section-title" id="collectionModalTitle">All Products</h2>
+          <p id="collectionModalCount" style="font-size: 14px; color: #666;"></p>
+        </div>
+        <div class="collection-modal__controls">
+          <label for="collectionSort" style="font-size: 14px; color: #555;">Sort by:</label>
+          <select id="collectionSort" class="sort-select">
+            <option value="featured">Featured</option>
+            <option value="best-selling">Best Selling</option>
+            <option value="alpha-asc">Alphabetically, A–Z</option>
+            <option value="alpha-desc">Alphabetically, Z–A</option>
+            <option value="price-asc">Price, low to high</option>
+            <option value="price-desc">Price, high to low</option>
+          </select>
+        </div>
+      </div>
+      <div class="collection-modal__body">
+        <div class="product-grid" id="collectionModalGrid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Welcome 10% Off First Order Modal (Mirrors Fareed Book Centre popup)
+       ====================================================================== -->
+  <div class="modal" id="welcomeModal" role="dialog" aria-modal="true" aria-label="Get 10% Off">
+    <div class="modal__dialog modal__dialog--sm">
+      <button class="close-btn modal__close" data-close-all aria-label="Close popup">&times;</button>
+      <div class="welcome-modal-body" id="welcomeModalBody">
+        <span class="welcome-badge">IR Uniform Center Exclusive</span>
+        <h2 style="font-size: 28px; font-weight: 600; margin-bottom: 10px;">Get 10% off your first order</h2>
+        <p style="font-size: 15px; color: #555; margin-bottom: 20px;">
+          Join IR Uniform Center for seasonal uniform offers, restock alerts, and instant 10% savings.
+        </p>
+        <form id="welcomeOfferForm" style="display: flex; flex-direction: column; gap: 10px;">
+          <input type="email" required placeholder="Email address" style="padding: 12px 14px; border: 1px solid #d5d5d5; border-radius: 4px;" />
+          <input type="tel" placeholder="Mobile / WhatsApp number (optional)" style="padding: 12px 14px; border: 1px solid #d5d5d5; border-radius: 4px;" />
+          <button type="submit" class="btn btn--navy" style="width: 100%; margin-top: 4px;">Get my 10% off</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/placeholders.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
